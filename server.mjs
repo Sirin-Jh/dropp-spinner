@@ -1,9 +1,9 @@
-// Optional local preview; PHP hosting only needs index.php and public/.
+// Optional local preview; static hosting only needs index.html and public/.
 import http from 'node:http';
 import { readFileSync } from 'node:fs';
 const files = {
-  '/': ['index.php', 'text/html'],
-  '/index.php': ['index.php', 'text/html'],
+  '/': ['index.html', 'text/html'],
+  '/index.html': ['index.html', 'text/html'],
   '/public/style.css': ['public/style.css', 'text/css'],
   '/public/app.js': ['public/app.js', 'text/javascript'],
 };
