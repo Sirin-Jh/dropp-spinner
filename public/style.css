@@ -22,3 +22,9 @@ a:focus-visible, button:focus-visible { outline: 3px solid #7e9658; outline-offs
 .result > span { font-size: 9px; letter-spacing: 2px; } .result h1 { font-size: 32px; margin: 10px 0; color: #456039; } .result p { font-size: 12px; color: #626b56; line-height: 1.6; margin-bottom: 0; }
 @media (max-width: 380px) { .spin-card { padding: 23px 16px; } header { padding-top: 26px; } }
 @media (prefers-reduced-motion: reduce) { .wheel { transition-duration: .01s; } }
+.admin-card h1 { margin-top: 0; font-size: 25px; }
+.admin-card p { font-size: 14px; line-height: 1.6; }
+.admin-card label { display: block; font-size: 14px; font-weight: 700; margin: 22px 0 8px; }
+.admin-card input { display: block; width: 100%; min-width: 0; font-size: 16px; padding: 14px 12px; border: 1px solid #aab49b; border-radius: 8px; background: #fafaf1; }
+.admin-card button { margin-top: 15px; }
+.admin-card .secondary { background: #526748; }

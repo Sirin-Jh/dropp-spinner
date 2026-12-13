@@ -1,1 +1,1 @@
-{"name":"dropp-offer-spinner","version":"1.0.0","private":true,"scripts":{"start":"node server.mjs","build":"node build.mjs"},"engines":{"node":">=18"}}
+{"name":"dropp-offer-spinner","version":"1.0.0","private":true,"scripts":{"start":"node preview.mjs","build":"node build.mjs","test":"node --test tests/*.test.mjs"},"engines":{"node":">=18"}}

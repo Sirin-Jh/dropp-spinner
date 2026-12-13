@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>Customer links — DROPP Clothings</title>
+  <link rel="stylesheet" href="public/style.css">
+  <script src="public/admin.js" defer></script>
+</head>
+<body>
+  <header><a class="brand" href="./">DROPP<span>CLOTHINGS</span></a></header>
+  <main>
+    <section class="spin-card admin-card">
+      <h1>Customer spin links</h1>
+      <p>Generate one personal link for each new customer. Each link allows one spin.</p>
+      <form id="generate-form">
+        <label for="password">Admin password</label>
+        <input id="password" type="password" autocomplete="current-password" minlength="16" required>
+        <button id="generate" type="submit">GENERATE CUSTOMER LINK</button>
+      </form>
+      <p id="admin-status" class="spin-caption" role="status" aria-live="polite"></p>
+      <div id="generated" hidden>
+        <label for="customer-link">Customer link</label>
+        <input id="customer-link" type="text" readonly>
+        <button id="copy" type="button">COPY LINK</button>
+        <button id="share" class="secondary" type="button" hidden>SHARE LINK</button>
+        <p>Send this link to one customer. Generate a new link for the next customer.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
